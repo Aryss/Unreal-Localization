@@ -71,6 +71,8 @@ HUDConfigText="HUD Layout"
 HUDConfigHelp="Use the left and right arrow keys to select a Heads Up Display configuration."
 CrosshairText="Crosshair Style"
 CrosshairHelp="Choose the crosshair appearing at the center of your screen."
+CrosshairScaleText="Crosshair Scale"
+CrosshairScaleHelp="Scaling of the crosshair on HUD."
 
 [UMenuMutatorCW]
 ExcludeCaption="Mutators not Used"
@@ -251,6 +253,14 @@ LightLODHelp="Changes the lighting LOD (level of detail) aggressiveness on the g
 NotAvailableText="Not available"
 BorderlessFSText="Fake Fullscreen"
 BorderlessFSHelp="Specifies if Unreal should run game in fake fullscreen (borderless windowed) mode."
+AutoGUIScalingText="Override GUI Scaling"
+AutoGUIScalingHelp="If checked, you can control the scale of both menu and in-game windows."
+GUIScalingText="GUI Scaling Factor"
+GUIScalingHelp="Adjust the scale of the user interface."
+NoSmoothRenderText="NoSmooth view filtering"
+NoSmoothRenderHelp="Disable world view texture smoothing (for that retro view mode)"
+HDTexturesText="Use HD Textures"
+HDTexturesHelp="Allow game to run with new HD textures when in hi-res mode."
 
 [UMenuPlayerSetupClient]
 NameText="Name:"
@@ -633,6 +643,8 @@ NetSpeeds[1]="(Dial-Up Networking)"
 NetSpeeds[2]="(Broadband)"
 NetSpeeds[3]="(Broadband)"
 NetSpeeds[4]="(LAN)"
+CNetSpeedText="Custom"
+CNetSpeedHelp="Enter customized NetSpeed here."
 
 [UMenuMultiplayerMenu]
 StartName="&Start New Multiplayer Game"
